@@ -1,3 +1,9 @@
+# Laboratorio 1 - Procesamiento de datos de sensores
+# Autores: 
+#   Luis Guillermo Huchaca Hancco - U17211861
+#   Jhon Larry Velezmoro Soza - U20202548
+# Fecha: 30 de septiembre de 2025
+
 import csv
 from datetime import datetime
 from pathlib import Path
